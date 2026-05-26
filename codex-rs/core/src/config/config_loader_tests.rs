@@ -1792,14 +1792,14 @@ async fn load_config_layers_includes_cloud_hook_requirements() -> anyhow::Result
     let requirements = format!(
         r#"
 [hooks]
-managed_dir = "{}"
+managed_dir = '{}'
 
 [[hooks.PreToolUse]]
 matcher = "^Bash$"
 
 [[hooks.PreToolUse.hooks]]
 type = "command"
-command = "python3 {}/pre.py"
+command = 'python3 {}/pre.py'
 timeout = 10
 statusMessage = "checking"
 "#,
